@@ -22,4 +22,6 @@ synth/local/
 synth/**/*.log
 !synth/gazetteer/merchants.csv
 !synth/out/synthetic_public.csv
+!synth/events_v2/release/messages.csv
+synth/events_v2/experiments/
 

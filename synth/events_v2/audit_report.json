@@ -1,0 +1,14 @@
+{
+  "rows_validated": 24000,
+  "entities_validated": 94194,
+  "fixture_count": 13,
+  "all_event_types_present": true,
+  "hashes_match": true,
+  "family_overlap": 0,
+  "merchant_overlap": 0,
+  "bio_alignment_errors": 0,
+  "json_schema_check": true,
+  "private_data_opened": false,
+  "limits": "Structural/normalization tests and authored targets do not establish real-world model accuracy or native Arabic quality.",
+  "git_release_bytes_match": true
+}

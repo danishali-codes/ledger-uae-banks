@@ -1,5 +1,7 @@
 # Synthetic UAE/GCC SMS benchmark
 
+For the broader event-detection and field-extraction system, see [events_v2/README.md](events_v2/README.md): a separate 24,000-row span-annotated corpus and Android/browser system design. The older benchmark below concerns spending categories and is preserved unchanged.
+
 This extends Ledger without changing its categoriser. Public synthetic data comes only from independently authored illustrative templates, a public business gazetteer, and synthetic numeric values. Actual bank wording and observed statement descriptors are not claimed. Read `research/merchants_and_formats.md` and `research/sources.json` before reusing external material.
 
 ## Public dataset: one command
