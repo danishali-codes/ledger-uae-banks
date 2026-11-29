@@ -1,2 +1,2 @@
 # Preserve exact dataset bytes, including quoted newlines and manifest checksums.
-synth/events_v2/release/* -text
+synth/events_v2/release/* -text -whitespace
